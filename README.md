@@ -8,16 +8,6 @@
 
 ---
 
-### 🧩 About Me
-
-🎓 **Final-year B.Tech student at NIT Jamshedpur**  
-💼 **Former SDE Intern at Adani Wilmar Limited (AWL)**  
-🏆 **Smart India Hackathon 2024 Winner (SIH)**  
-💡 **Passionate about Full-Stack Development**  
-📚 **Solved 300+ DSA problems** on **LeetCode** & **GeeksforGeeks**
-
----
-
 ### 🏅 My Journey So Far
 
 <div align="center">
@@ -45,6 +35,16 @@
 </table>
 
 </div>
+
+---
+
+### 🧩 About Me
+
+🎓 **Final-year B.Tech student at NIT Jamshedpur**  
+💼 **Former SDE Intern at Adani Wilmar Limited (AWL)**  
+🏆 **Smart India Hackathon 2024 Winner (SIH)**  
+💡 **Passionate about Full-Stack Development**  
+📚 **Solved 300+ DSA problems** on **LeetCode** & **GeeksforGeeks**
 
 ---
 
